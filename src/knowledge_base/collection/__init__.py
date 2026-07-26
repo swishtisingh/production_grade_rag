@@ -1,0 +1,1 @@
+"""Document and asset collectors."""

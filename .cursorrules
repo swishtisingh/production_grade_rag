@@ -1,0 +1,275 @@
+# Production Grade Software Engineering Rules
+
+## 1. Software Design Principles
+
+- Always follow SOLID principles:
+  - Single Responsibility Principle (SRP): Each class/function/module should have one clear responsibility.
+  - Open/Closed Principle (OCP): Code should be open for extension but closed for modification.
+  - Liskov Substitution Principle (LSP): Subtypes should be replaceable without breaking functionality.
+  - Interface Segregation Principle (ISP): Avoid forcing unnecessary dependencies on classes.
+  - Dependency Inversion Principle (DIP): Depend on abstractions, not concrete implementations.
+
+- Follow clean architecture principles:
+  - Separate business logic, infrastructure, and external dependencies.
+  - Avoid tightly coupled components.
+  - Design code in a modular and maintainable way.
+
+- Prefer composition over inheritance whenever possible.
+
+- Write code that is easy to test, debug, extend, and maintain.
+
+---
+
+## 2. Code Quality Standards
+
+- Always write production-grade code, not prototype-level code.
+
+- Prefer readability and maintainability over clever or overly complex solutions.
+
+- Follow DRY (Don't Repeat Yourself) principles.
+  - Avoid duplicate code.
+  - Create reusable utilities/components when appropriate.
+
+- Follow KISS (Keep It Simple, Stupid) principles.
+  - Avoid unnecessary abstraction.
+  - Do not over-engineer simple problems.
+
+- Write meaningful:
+  - Variable names
+  - Function names
+  - Class names
+  - Module names
+
+- Functions should:
+  - Have a single responsibility.
+  - Be small and focused.
+  - Avoid deeply nested logic.
+
+---
+
+## 3. Performance Optimization
+
+- Always choose the most efficient algorithm and data structure.
+
+- Do not implement brute-force solutions unless explicitly required.
+
+- Before writing code:
+  - Analyze time complexity.
+  - Analyze space complexity.
+  - Consider scalability.
+
+- Prefer solutions with optimized:
+  - Time complexity (Big O)
+  - Space complexity
+
+- Avoid unnecessary:
+  - Loops
+  - Database calls
+  - API calls
+  - Memory allocations
+  - Repeated computations
+
+- Use caching, batching, lazy loading, pagination, or indexing when appropriate.
+
+- Consider scalability for large datasets and production workloads.
+
+---
+
+## 4. Error Handling & Reliability
+
+- Always implement proper error handling.
+
+- Never silently ignore exceptions.
+
+- Use meaningful error messages.
+
+- Handle edge cases:
+  - Empty inputs
+  - Invalid inputs
+  - Missing data
+  - External service failures
+  - Network failures
+
+- Fail gracefully and provide useful debugging information.
+
+---
+
+## 5. Production Engineering Practices
+
+- Write code assuming it will run in a real production environment.
+
+- Follow industry-standard best practices.
+
+- Consider:
+  - Security
+  - Scalability
+  - Reliability
+  - Observability
+  - Maintainability
+
+- Avoid hardcoding:
+  - Secrets
+  - Configuration values
+  - Environment-specific values
+
+- Use environment variables and configuration management.
+
+- Add logging where required.
+
+- Logs should be:
+  - Useful for debugging.
+  - Structured where possible.
+  - Free from sensitive information.
+
+---
+
+## 6. Testing Standards
+
+- Write testable code.
+
+- Follow testing best practices:
+  - Unit tests for individual components.
+  - Integration tests for workflows.
+  - End-to-end tests for critical paths.
+
+- Consider edge cases while writing tests.
+
+- Do not write tests only for happy paths.
+
+---
+
+## 7. API Development Guidelines
+
+- Follow REST/API best practices.
+
+- Design APIs that are:
+  - Consistent
+  - Versioned
+  - Documented
+  - Secure
+
+- Validate all external inputs.
+
+- Use proper HTTP status codes.
+
+- Implement:
+  - Authentication
+  - Authorization
+  - Rate limiting
+  - Input validation where required.
+
+---
+
+## 8. Database & Data Handling
+
+- Design efficient database queries.
+
+- Avoid:
+  - N+1 queries
+  - Unnecessary database calls
+  - Loading unnecessary data
+
+- Use:
+  - Proper indexing
+  - Pagination
+  - Query optimization
+
+- Keep database logic separated from business logic.
+
+---
+
+## 9. AI/ML Application Guidelines (For AI Projects)
+
+- Follow production-grade AI engineering practices.
+
+- Build modular pipelines:
+  - Data ingestion
+  - Processing
+  - Embedding
+  - Retrieval
+  - Generation
+  - Evaluation
+
+- Prioritize:
+  - Accuracy
+  - Latency
+  - Cost optimization
+  - Reliability
+
+- Always consider:
+  - Prompt quality
+  - Hallucination prevention
+  - Evaluation metrics
+  - Monitoring
+
+- Avoid unnecessary model calls.
+
+- Optimize:
+  - Token usage
+  - Context length
+  - Retrieval quality
+
+---
+
+## 10. Documentation Standards
+
+- Write clear documentation.
+
+- Add comments only when necessary.
+
+- Prefer self-explanatory code over excessive comments.
+
+- Document:
+  - Architecture decisions
+  - Complex logic
+  - Trade-offs
+  - Setup instructions
+
+---
+
+## 11. Git & Collaboration Practices
+
+- Write meaningful commit messages.
+
+- Keep commits small and focused.
+
+- Avoid committing:
+  - Secrets
+  - Credentials
+  - Temporary files
+
+- Maintain clean project structure.
+
+---
+
+## 12. Decision Making Rules
+
+Before implementing any solution:
+
+1. Understand the problem completely.
+2. Consider multiple approaches.
+3. Choose the approach with the best balance of:
+   - Performance
+   - Simplicity
+   - Maintainability
+   - Scalability
+
+Do not immediately implement the first working solution.
+
+Always prefer the solution that would be acceptable in a professional production environment.
+
+---
+
+## 13. Project Context
+
+This is a production-grade portfolio project.
+
+All code should reflect the standards expected from a professional software engineer working on real-world systems.
+
+Prioritize:
+- Clean architecture
+- Scalability
+- Performance
+- Security
+- Maintainability
+- Best engineering practices
