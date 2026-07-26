@@ -1,0 +1,1 @@
+"""Collector protocol / base interface."""
