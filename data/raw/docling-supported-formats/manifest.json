@@ -1,0 +1,32 @@
+{
+  "adapter": "http",
+  "artifact_path": "document.html",
+  "assets": [
+    {
+      "alt_text": "Docling",
+      "content_hash": "f2133f1ee83f4f5723881b0a57009b93b47c416a05877973e227580da0314a8e",
+      "id": "89894ab6855bfc3a",
+      "media_type": "image/png",
+      "path": "assets/images/89894ab6855b-logo.png",
+      "size_bytes": 264436,
+      "source_url": "https://docling-project.github.io/docling/assets/logo.png"
+    }
+  ],
+  "changed": true,
+  "content_hash": "d69cfdd572282141887c1f80d072c11d892ff5aaf0d623ce6e60796951d663f9",
+  "content_type": "text/html",
+  "error": null,
+  "fetched_at": "2026-07-30T04:33:08.355383Z",
+  "final_url": "https://docling-project.github.io/docling/usage/supported_formats/",
+  "pillar": "15-multimodal-ai",
+  "requested_url": "https://docling-project.github.io/docling/usage/supported_formats/",
+  "saved_at": "2026-07-30T04:33:08.357616Z",
+  "schema_version": 1,
+  "size_bytes": 85186,
+  "source_id": "docling-supported-formats",
+  "source_path": null,
+  "source_url": "https://docling-project.github.io/docling/usage/supported_formats/",
+  "status": "success",
+  "status_code": 200,
+  "title": "Docling \u2014 Supported Formats"
+}

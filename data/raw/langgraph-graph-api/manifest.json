@@ -1,0 +1,22 @@
+{
+  "adapter": "http",
+  "artifact_path": "document.html",
+  "assets": [],
+  "changed": true,
+  "content_hash": "20200403bd06b88c3daa2c049522b6c6079ac89acf0c95654d64dc954fc8d340",
+  "content_type": "text/html",
+  "error": null,
+  "fetched_at": "2026-07-30T04:32:50.503718Z",
+  "final_url": "https://docs.langchain.com/oss/python/langgraph/graph-api",
+  "pillar": "02-agent-frameworks",
+  "requested_url": "https://docs.langchain.com/oss/python/langgraph/graph-api",
+  "saved_at": "2026-07-30T04:32:50.504771Z",
+  "schema_version": 1,
+  "size_bytes": 1551927,
+  "source_id": "langgraph-graph-api",
+  "source_path": null,
+  "source_url": "https://docs.langchain.com/oss/python/langgraph/graph-api",
+  "status": "success",
+  "status_code": 200,
+  "title": "LangGraph \u2014 Graph API Overview"
+}

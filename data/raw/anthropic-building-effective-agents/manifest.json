@@ -1,0 +1,95 @@
+{
+  "adapter": "http",
+  "artifact_path": "document.html",
+  "assets": [
+    {
+      "alt_text": null,
+      "content_hash": "0524bf50decec2782cb124bb6b057b922ea56741b0af39d58ca4deb4790b48aa",
+      "id": "754f8b0075382087",
+      "media_type": "image/webp",
+      "path": "assets/images/754f8b007538-image.webp",
+      "size_bytes": 18406,
+      "source_url": "https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2Fd3083d3f40bb2b6f477901cc9a240738d3dd1371-2401x1000.png&w=3840&q=75"
+    },
+    {
+      "alt_text": null,
+      "content_hash": "022ec4a8662d6d92ca151a8b9f4636461539bc71d76418799163c202ea140f47",
+      "id": "e4b0275bce23eb50",
+      "media_type": "image/webp",
+      "path": "assets/images/e4b0275bce23-image.webp",
+      "size_bytes": 16228,
+      "source_url": "https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F7418719e3dab222dccb379b8879e1dc08ad34c78-2401x1000.png&w=3840&q=75"
+    },
+    {
+      "alt_text": null,
+      "content_hash": "b08c9b37cffbaadad9c13f88f9a8acef23b8fab5d91fae8af91e32d639f34f5b",
+      "id": "5bce8e8ba738253f",
+      "media_type": "image/webp",
+      "path": "assets/images/5bce8e8ba738-image.webp",
+      "size_bytes": 15210,
+      "source_url": "https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F5c0c0e9fe4def0b584c04d37849941da55e5e71c-2401x1000.png&w=3840&q=75"
+    },
+    {
+      "alt_text": null,
+      "content_hash": "f7b187ff1ec41cb13321cf8c7f322d04fa483970d9c0c181f515ddd83d6b0c1e",
+      "id": "37ba6e83436fa7a3",
+      "media_type": "image/webp",
+      "path": "assets/images/37ba6e83436f-image.webp",
+      "size_bytes": 15346,
+      "source_url": "https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F406bb032ca007fd1624f261af717d70e6ca86286-2401x1000.png&w=3840&q=75"
+    },
+    {
+      "alt_text": null,
+      "content_hash": "af9dba1aa035fc46394bca96f4d7f3bc2d1b79b79ac0547b40cd262cdb90eda8",
+      "id": "5c380b718a8af043",
+      "media_type": "image/webp",
+      "path": "assets/images/5c380b718a8a-image.webp",
+      "size_bytes": 17602,
+      "source_url": "https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F8985fc683fae4780fb34eab1365ab78c7e51bc8e-2401x1000.png&w=3840&q=75"
+    },
+    {
+      "alt_text": null,
+      "content_hash": "9268a78e2f95acd38e14538dc78b9b8ee9d0cf9c6ebeee1d734fab5d3e777b32",
+      "id": "4cc05b163c55f970",
+      "media_type": "image/webp",
+      "path": "assets/images/4cc05b163c55-image.webp",
+      "size_bytes": 17812,
+      "source_url": "https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F14f51e6406ccb29e695da48b17017e899a6119c7-2401x1000.png&w=3840&q=75"
+    },
+    {
+      "alt_text": null,
+      "content_hash": "1da17150f92de8f3a29d99a7e61a16773c036e262f2c500f510308de435f790f",
+      "id": "8ad9861f2cdf8ba8",
+      "media_type": "image/webp",
+      "path": "assets/images/8ad9861f2cdf-image.webp",
+      "size_bytes": 15066,
+      "source_url": "https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F58d9f10c985c4eb5d53798dea315f7bb5ab6249e-2401x1000.png&w=3840&q=75"
+    },
+    {
+      "alt_text": null,
+      "content_hash": "13308ec591efc3a3ec7eb32ebfa5f56021a8926fefd6ad6458c8a33b627dd819",
+      "id": "e6b3858deeb7036e",
+      "media_type": "image/webp",
+      "path": "assets/images/e6b3858deeb7-image.webp",
+      "size_bytes": 31614,
+      "source_url": "https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F4b9a1f4eb63d5962a6e1746ac26bbc857cf3474f-2400x1666.png&w=3840&q=75"
+    }
+  ],
+  "changed": true,
+  "content_hash": "5fe1fb9b24f4dcfaab584c6308a17173c259f8fd696115452cffbace789b795f",
+  "content_type": "text/html",
+  "error": null,
+  "fetched_at": "2026-07-30T04:32:45.788505Z",
+  "final_url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "pillar": "08-agentic-concepts",
+  "requested_url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "saved_at": "2026-07-30T04:32:45.798666Z",
+  "schema_version": 1,
+  "size_bytes": 185170,
+  "source_id": "anthropic-building-effective-agents",
+  "source_path": null,
+  "source_url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "status": "success",
+  "status_code": 200,
+  "title": "Anthropic \u2014 Building Effective Agents"
+}

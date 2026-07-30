@@ -1,0 +1,22 @@
+{
+  "adapter": "http",
+  "artifact_path": "document.html",
+  "assets": [],
+  "changed": true,
+  "content_hash": "771230a660f212608a50f15dd3abdb279f5c09ad7c8f576e671a7e060ca494b7",
+  "content_type": "text/html",
+  "error": null,
+  "fetched_at": "2026-07-30T04:32:57.845519Z",
+  "final_url": "https://qdrant.tech/documentation/concepts/points/",
+  "pillar": "05-vector-databases",
+  "requested_url": "https://qdrant.tech/documentation/concepts/points/",
+  "saved_at": "2026-07-30T04:32:57.846435Z",
+  "schema_version": 1,
+  "size_bytes": 315,
+  "source_id": "qdrant-points",
+  "source_path": null,
+  "source_url": "https://qdrant.tech/documentation/concepts/points/",
+  "status": "success",
+  "status_code": 200,
+  "title": "Qdrant \u2014 Points"
+}

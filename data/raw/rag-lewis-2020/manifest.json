@@ -1,0 +1,22 @@
+{
+  "adapter": "pdf",
+  "artifact_path": "document.pdf",
+  "assets": [],
+  "changed": true,
+  "content_hash": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+  "content_type": "application/pdf",
+  "error": null,
+  "fetched_at": "2026-07-30T04:33:02.886924Z",
+  "final_url": "https://arxiv.org/pdf/2005.11401",
+  "pillar": "16-research-papers",
+  "requested_url": "https://arxiv.org/pdf/2005.11401.pdf",
+  "saved_at": "2026-07-30T04:33:02.889205Z",
+  "schema_version": 1,
+  "size_bytes": 885323,
+  "source_id": "rag-lewis-2020",
+  "source_path": null,
+  "source_url": "https://arxiv.org/pdf/2005.11401.pdf",
+  "status": "success",
+  "status_code": 200,
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+}

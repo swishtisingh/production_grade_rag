@@ -1,0 +1,41 @@
+{
+  "adapter": "http",
+  "artifact_path": "document.html",
+  "assets": [
+    {
+      "alt_text": "logo",
+      "content_hash": "0b783d295a2d56abf29ea510608865367d8911302f88055675b029ba03464f2f",
+      "id": "7fb895ae4b24039e",
+      "media_type": "image/png",
+      "path": "assets/images/7fb895ae4b24-ragas-logo.png",
+      "size_bytes": 877,
+      "source_url": "https://docs.ragas.io/en/stable/_static/imgs/ragas-logo.png"
+    },
+    {
+      "alt_text": "Component-wise Evaluation",
+      "content_hash": "78aeec4585c9715d76427660200cb689eebd35f6cb9f0b7046acadf53c61cde8",
+      "id": "67e930d2c3fe6638",
+      "media_type": "image/png",
+      "path": "assets/images/67e930d2c3fe-metrics_mindmap.png",
+      "size_bytes": 15509,
+      "source_url": "https://docs.ragas.io/en/stable/_static/imgs/metrics_mindmap.png"
+    }
+  ],
+  "changed": true,
+  "content_hash": "a3ceb880695dec3ddfde6725b69f6e1bfaf417922a6e2124322fa209a773298f",
+  "content_type": "text/html",
+  "error": null,
+  "fetched_at": "2026-07-30T04:33:05.713128Z",
+  "final_url": "https://docs.ragas.io/en/stable/concepts/metrics/overview/",
+  "pillar": "06-evaluation",
+  "requested_url": "https://docs.ragas.io/en/stable/concepts/metrics/overview/",
+  "saved_at": "2026-07-30T04:33:05.715827Z",
+  "schema_version": 1,
+  "size_bytes": 140606,
+  "source_id": "ragas-metrics-overview",
+  "source_path": null,
+  "source_url": "https://docs.ragas.io/en/stable/concepts/metrics/overview/",
+  "status": "success",
+  "status_code": 200,
+  "title": "RAGAS \u2014 Overview of Metrics"
+}

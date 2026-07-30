@@ -13,6 +13,8 @@ collection:
   max_retries: 3
   rate_limit_requests_per_second: 1.0
   download_images: true
+  max_response_size_bytes: 52428800  # 50 MiB safety limit
+  max_images_per_page: 50
 
 normalization:
   output_format: markdown
