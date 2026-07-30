@@ -1,0 +1,22 @@
+{
+  "adapter": "llms_txt",
+  "artifact_path": "document.txt",
+  "assets": [],
+  "changed": true,
+  "content_hash": "e08a51325149feaf486ac94bf195e7e5ad8f777aa4d0ff093eae8dacd2ea1de0",
+  "content_type": "text/plain",
+  "error": null,
+  "fetched_at": "2026-07-30T04:32:52.249230Z",
+  "final_url": "https://modelcontextprotocol.io/llms.txt",
+  "pillar": "09-mcp-tool-calling",
+  "requested_url": "https://modelcontextprotocol.io/llms.txt",
+  "saved_at": "2026-07-30T04:32:52.251593Z",
+  "schema_version": 1,
+  "size_bytes": 20720,
+  "source_id": "mcp-llms-txt",
+  "source_path": null,
+  "source_url": "https://modelcontextprotocol.io/llms.txt",
+  "status": "success",
+  "status_code": 200,
+  "title": "Model Context Protocol \u2014 llms.txt index"
+}

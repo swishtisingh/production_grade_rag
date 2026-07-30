@@ -1,0 +1,22 @@
+{
+  "adapter": "http",
+  "artifact_path": "document.html",
+  "assets": [],
+  "changed": true,
+  "content_hash": "be7982a4538beab5f80a3f0ef20d9263cdca82d901ed9ae2f383f01f5c8f303c",
+  "content_type": "text/html",
+  "error": null,
+  "fetched_at": "2026-07-30T04:32:51.054545Z",
+  "final_url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+  "pillar": "09-mcp-tool-calling",
+  "requested_url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+  "saved_at": "2026-07-30T04:32:51.055856Z",
+  "schema_version": 1,
+  "size_bytes": 290050,
+  "source_id": "mcp-intro",
+  "source_path": null,
+  "source_url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+  "status": "success",
+  "status_code": 200,
+  "title": "Model Context Protocol \u2014 Getting Started"
+}

@@ -1,0 +1,45 @@
+# Corpus pillars for the AI Engineering Knowledge Assistant
+
+pillars:
+  - id: 01-foundation-models
+    name: Foundation Models
+  - id: 02-agent-frameworks
+    name: Agent Frameworks
+  - id: 03-rag
+    name: RAG
+  - id: 04-embeddings
+    name: Embeddings
+  - id: 05-vector-databases
+    name: Vector Databases
+  - id: 06-evaluation
+    name: Evaluation
+  - id: 07-observability
+    name: Observability
+  - id: 08-agentic-concepts
+    name: Agentic AI Concepts
+  - id: 09-mcp-tool-calling
+    name: MCP & Tool Calling
+  - id: 10-api-development
+    name: API Development
+  - id: 11-deployment
+    name: Deployment
+  - id: 12-ai-system-design
+    name: AI System Design
+  - id: 13-security
+    name: Security
+  - id: 14-production-engineering
+    name: Production Engineering
+  - id: 15-multimodal-ai
+    name: Multimodal AI
+  - id: 16-research-papers
+    name: Research Papers
+  - id: 17-engineering-blogs
+    name: Engineering Blogs
+  - id: 18-case-studies
+    name: Case Studies
+  - id: 19-responsible-ai
+    name: Responsible AI
+  - id: 20-cost-performance
+    name: Cost & Performance Engineering
+  - id: 21-decision-guides
+    name: Decision Guides

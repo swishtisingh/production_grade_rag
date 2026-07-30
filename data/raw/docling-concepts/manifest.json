@@ -1,0 +1,41 @@
+{
+  "adapter": "http",
+  "artifact_path": "document.html",
+  "assets": [
+    {
+      "alt_text": "Docling",
+      "content_hash": "f2133f1ee83f4f5723881b0a57009b93b47c416a05877973e227580da0314a8e",
+      "id": "89894ab6855bfc3a",
+      "media_type": "image/png",
+      "path": "assets/images/89894ab6855b-logo.png",
+      "size_bytes": 264436,
+      "source_url": "https://docling-project.github.io/docling/assets/logo.png"
+    },
+    {
+      "alt_text": "Docling architecture",
+      "content_hash": "ff3b3a9d7851384670379545a8fe7a4bd84e4a5a3e445c9da3d066045bd20db8",
+      "id": "b5a72d3510f18f40",
+      "media_type": "image/png",
+      "path": "assets/images/b5a72d3510f1-docling_arch.png",
+      "size_bytes": 467220,
+      "source_url": "https://docling-project.github.io/docling/assets/docling_arch.png"
+    }
+  ],
+  "changed": true,
+  "content_hash": "a1cc0263257ca3f9d52bd2829ecf7fc5282deb13fc961a725ed17c2391b6a356",
+  "content_type": "text/html",
+  "error": null,
+  "fetched_at": "2026-07-30T04:32:49.017593Z",
+  "final_url": "https://docling-project.github.io/docling/concepts/",
+  "pillar": "15-multimodal-ai",
+  "requested_url": "https://docling-project.github.io/docling/concepts/",
+  "saved_at": "2026-07-30T04:32:49.021911Z",
+  "schema_version": 1,
+  "size_bytes": 78538,
+  "source_id": "docling-concepts",
+  "source_path": null,
+  "source_url": "https://docling-project.github.io/docling/concepts/",
+  "status": "success",
+  "status_code": 200,
+  "title": "Docling \u2014 Concepts"
+}

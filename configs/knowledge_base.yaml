@@ -1,0 +1,27 @@
+# Knowledge Base Builder configuration
+
+paths:
+  registry: data/registry/sources.yaml
+  pillars: data/registry/pillars.yaml
+  raw: data/raw
+  processed: data/processed
+  decision_guides: data/decision_guides
+
+collection:
+  user_agent: "production-grade-rag-kb-builder/0.1"
+  request_timeout_seconds: 30
+  max_retries: 3
+  rate_limit_requests_per_second: 1.0
+  download_images: true
+  max_response_size_bytes: 52428800  # 50 MiB safety limit
+  max_images_per_page: 50
+
+normalization:
+  output_format: markdown
+  extract_images: true
+  run_ocr: true
+  generate_captions: true
+
+versioning:
+  hash_algorithm: sha256
+  skip_unchanged: true

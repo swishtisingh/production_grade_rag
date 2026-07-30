@@ -1,0 +1,222 @@
+# Source catalog for the knowledge base builder.
+#
+# Schema fields:
+#   id            Unique source id (used as folder name under data/raw/)
+#   title         Human-readable title
+#   pillar        Must match an id in pillars.yaml
+#   url           Remote URL (required for pdf/http/llms_txt)
+#   path          Local path (required for local/curated sources)
+#   adapter       pdf | http | llms_txt | sitemap | github | local
+#   doc_type      paper | official-docs | blog | decision-guide
+#   priority      Lower = collect first (1 is highest)
+#   enabled       Include in builds when true
+#   multimodal    Expect images / figures / OCR-worthy content
+#   license       Optional license / terms note
+#   discover_from Optional root for discovery adapters (llms_txt/sitemap)
+#   include_url_contains  Optional URL filters for discovery expansion
+#   notes         Free-form collector guidance
+#
+# Batch 1 — seed corpus for multimodal KB + RAG
+
+sources:
+  # ---------------------------------------------------------------------------
+  # 1) RAG paper (PDF + figures)
+  # ---------------------------------------------------------------------------
+  - id: rag-lewis-2020
+    title: "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+    pillar: 16-research-papers
+    url: https://arxiv.org/pdf/2005.11401.pdf
+    adapter: pdf
+    doc_type: paper
+    priority: 1
+    enabled: true
+    multimodal: true
+    license: "arXiv non-exclusive distribution"
+    notes: "Extract figures; OCR figure text; keep abstract + method diagrams."
+
+  # ---------------------------------------------------------------------------
+  # 2) ReAct paper (PDF + figures)
+  # ---------------------------------------------------------------------------
+  - id: react-yao-2022
+    title: "ReAct: Synergizing Reasoning and Acting in Language Models"
+    pillar: 16-research-papers
+    url: https://arxiv.org/pdf/2210.03629.pdf
+    adapter: pdf
+    doc_type: paper
+    priority: 1
+    enabled: true
+    multimodal: true
+    license: "arXiv non-exclusive distribution"
+    notes: "Preserve trajectory / architecture figures for multimodal retrieval."
+
+  # ---------------------------------------------------------------------------
+  # 3) MCP intro + discovery via llms.txt
+  # ---------------------------------------------------------------------------
+  - id: mcp-intro
+    title: "Model Context Protocol — Getting Started"
+    pillar: 09-mcp-tool-calling
+    url: https://modelcontextprotocol.io/docs/getting-started/intro
+    adapter: http
+    doc_type: official-docs
+    priority: 1
+    enabled: true
+    multimodal: true
+    notes: "Seed page; also expand from mcp-llms-txt discovery source."
+
+  - id: mcp-llms-txt
+    title: "Model Context Protocol — llms.txt index"
+    pillar: 09-mcp-tool-calling
+    url: https://modelcontextprotocol.io/llms.txt
+    discover_from: https://modelcontextprotocol.io/llms.txt
+    adapter: llms_txt
+    doc_type: official-docs
+    priority: 1
+    enabled: true
+    multimodal: true
+    include_url_contains:
+      - /docs/
+      - /specification/
+      - architecture
+    notes: "Discover only intro/architecture/spec pages; do not ingest entire site."
+
+  # ---------------------------------------------------------------------------
+  # 4) LangGraph concepts (diagram-heavy)
+  # ---------------------------------------------------------------------------
+  - id: langgraph-graph-api
+    title: "LangGraph — Graph API Overview"
+    pillar: 02-agent-frameworks
+    url: https://docs.langchain.com/oss/python/langgraph/graph-api
+    adapter: http
+    doc_type: official-docs
+    priority: 1
+    enabled: true
+    multimodal: true
+    notes: "Priority page for graph/state/node/edge diagrams."
+
+  - id: langgraph-choosing-apis
+    title: "LangGraph — Choosing between Graph and Functional APIs"
+    pillar: 02-agent-frameworks
+    url: https://docs.langchain.com/oss/python/langgraph/choosing-apis
+    adapter: http
+    doc_type: official-docs
+    priority: 2
+    enabled: true
+    multimodal: true
+    notes: "Useful decision content; keep diagrams/screenshots if present."
+
+  # ---------------------------------------------------------------------------
+  # 5) Qdrant concepts
+  # ---------------------------------------------------------------------------
+  - id: qdrant-what-is
+    title: "Qdrant — What is Qdrant?"
+    pillar: 05-vector-databases
+    url: https://qdrant.tech/documentation/overview/what-is-qdrant/
+    adapter: http
+    doc_type: official-docs
+    priority: 1
+    enabled: true
+    multimodal: true
+    notes: "Architecture / vector DB comparison diagrams are high value."
+
+  - id: qdrant-points
+    title: "Qdrant — Points"
+    pillar: 05-vector-databases
+    url: https://qdrant.tech/documentation/concepts/points/
+    adapter: http
+    doc_type: official-docs
+    priority: 1
+    enabled: true
+    multimodal: true
+    notes: "Core data model: id, vector, payload; capture any illustrations."
+
+  # ---------------------------------------------------------------------------
+  # 6) Anthropic — Building effective agents
+  # ---------------------------------------------------------------------------
+  - id: anthropic-building-effective-agents
+    title: "Anthropic — Building Effective Agents"
+    pillar: 08-agentic-concepts
+    url: https://www.anthropic.com/engineering/building-effective-agents
+    adapter: http
+    doc_type: blog
+    priority: 1
+    enabled: true
+    multimodal: true
+    notes: "Pattern diagrams (workflows vs agents) are critical; OCR figure text."
+
+  # ---------------------------------------------------------------------------
+  # 7) OpenAI function calling + structured outputs
+  # ---------------------------------------------------------------------------
+  - id: openai-function-calling
+    title: "OpenAI — Function Calling"
+    pillar: 09-mcp-tool-calling
+    url: https://platform.openai.com/docs/guides/function-calling
+    adapter: http
+    doc_type: official-docs
+    priority: 1
+    enabled: true
+    multimodal: true
+    notes: "If platform URL redirects, accept developers.openai.com equivalent."
+
+  - id: openai-structured-outputs
+    title: "OpenAI — Structured Outputs"
+    pillar: 09-mcp-tool-calling
+    url: https://platform.openai.com/docs/guides/structured-outputs
+    adapter: http
+    doc_type: official-docs
+    priority: 1
+    enabled: true
+    multimodal: true
+    notes: "Capture schema examples and any flow diagrams."
+
+  # ---------------------------------------------------------------------------
+  # 8) RAGAS metrics overview
+  # ---------------------------------------------------------------------------
+  - id: ragas-metrics-overview
+    title: "RAGAS — Overview of Metrics"
+    pillar: 06-evaluation
+    url: https://docs.ragas.io/en/stable/concepts/metrics/overview/
+    adapter: http
+    doc_type: official-docs
+    priority: 1
+    enabled: true
+    multimodal: true
+    notes: "Seed metrics taxonomy; expand later to faithfulness/precision pages."
+
+  # ---------------------------------------------------------------------------
+  # 9) Docling — multimodal PDF/image extraction docs
+  # ---------------------------------------------------------------------------
+  - id: docling-concepts
+    title: "Docling — Concepts"
+    pillar: 15-multimodal-ai
+    url: https://docling-project.github.io/docling/concepts/
+    adapter: http
+    doc_type: official-docs
+    priority: 1
+    enabled: true
+    multimodal: true
+    notes: "Teaches the same multimodal extraction ideas this KB builder uses."
+
+  - id: docling-supported-formats
+    title: "Docling — Supported Formats"
+    pillar: 15-multimodal-ai
+    url: https://docling-project.github.io/docling/usage/supported_formats/
+    adapter: http
+    doc_type: official-docs
+    priority: 2
+    enabled: true
+    multimodal: true
+    notes: "Useful for PDF/image/table pipeline design decisions."
+
+  # ---------------------------------------------------------------------------
+  # 10) Decision guide (curated — you write this)
+  # ---------------------------------------------------------------------------
+  - id: dg-agent-vs-workflow
+    title: "Decision Guide — Agent vs Deterministic Workflow"
+    pillar: 21-decision-guides
+    path: data/decision_guides/agent_vs_deterministic_workflow.md
+    adapter: local
+    doc_type: decision-guide
+    priority: 1
+    enabled: true
+    multimodal: false
+    notes: "Curated. Write this yourself; do not scrape. Optional diagram later."
