@@ -1,0 +1,50 @@
+{
+  "adapter": "http",
+  "artifact_path": "document.html",
+  "assets": [
+    {
+      "alt_text": "logo",
+      "content_hash": "7b5d7cab08eb62c943d3d3476cf80d33c9d941f518b06d0740584d98f96a33da",
+      "id": "cfbf80518a01ca54",
+      "media_type": "image/svg+xml",
+      "path": "assets/images/cfbf80518a01-qdrant-logo.svg",
+      "size_bytes": 5086,
+      "source_url": "https://qdrant.tech/img/qdrant-logo.svg"
+    },
+    {
+      "alt_text": "Thumb up icon",
+      "content_hash": "11bbcc8f1f8691646a34c636549b533d60c9e103bd25cf8d3489ea8989286e14",
+      "id": "7ff13b3081a0eee8",
+      "media_type": "image/svg+xml",
+      "path": "assets/images/7ff13b3081a0-thumb-up.svg",
+      "size_bytes": 1334,
+      "source_url": "https://qdrant.tech/icons/outline/thumb-up.svg"
+    },
+    {
+      "alt_text": "Thumb down icon",
+      "content_hash": "1ff4157ef2103d83dfce561dc3b9fb5ac102b28929c24ad6309366257f2ca8d9",
+      "id": "e3b45fda80ed859e",
+      "media_type": "image/svg+xml",
+      "path": "assets/images/e3b45fda80ed-thumb-down.svg",
+      "size_bytes": 1331,
+      "source_url": "https://qdrant.tech/icons/outline/thumb-down.svg"
+    }
+  ],
+  "changed": true,
+  "content_hash": "d8893eb4e1722f74cf1b1b47bc794ff9d7dc5c7bb6e3be10cbd2cd60c98c52bc",
+  "content_type": "text/html",
+  "error": null,
+  "fetched_at": "2026-07-30T04:33:01.619552Z",
+  "final_url": "https://qdrant.tech/documentation/overview/what-is-qdrant/",
+  "pillar": "05-vector-databases",
+  "requested_url": "https://qdrant.tech/documentation/overview/what-is-qdrant/",
+  "saved_at": "2026-07-30T04:33:01.622619Z",
+  "schema_version": 1,
+  "size_bytes": 66389,
+  "source_id": "qdrant-what-is",
+  "source_path": null,
+  "source_url": "https://qdrant.tech/documentation/overview/what-is-qdrant/",
+  "status": "success",
+  "status_code": 200,
+  "title": "Qdrant \u2014 What is Qdrant?"
+}

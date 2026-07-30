@@ -1,0 +1,32 @@
+{
+  "adapter": "http",
+  "artifact_path": "document.html",
+  "assets": [
+    {
+      "alt_text": "OpenAI Developers",
+      "content_hash": "d5cc890ab11d5402efc37131624ae0cef1013643155c0ae9bf9aee67de21cd4f",
+      "id": "3420a01003db5bac",
+      "media_type": "image/svg+xml",
+      "path": "assets/images/3420a01003db-OpenAI_Developers.svg",
+      "size_bytes": 11728,
+      "source_url": "https://developers.openai.com/OpenAI_Developers.svg"
+    }
+  ],
+  "changed": true,
+  "content_hash": "60cdf0d304c9a6090dbe401964864aa62f97af308a0087b6c96fe151d1b74a03",
+  "content_type": "text/html",
+  "error": null,
+  "fetched_at": "2026-07-30T04:32:56.273013Z",
+  "final_url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+  "pillar": "09-mcp-tool-calling",
+  "requested_url": "https://platform.openai.com/docs/guides/structured-outputs",
+  "saved_at": "2026-07-30T04:32:56.278522Z",
+  "schema_version": 1,
+  "size_bytes": 1701940,
+  "source_id": "openai-structured-outputs",
+  "source_path": null,
+  "source_url": "https://platform.openai.com/docs/guides/structured-outputs",
+  "status": "success",
+  "status_code": 200,
+  "title": "OpenAI \u2014 Structured Outputs"
+}

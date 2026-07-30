@@ -1,0 +1,22 @@
+{
+  "adapter": "local",
+  "artifact_path": "document.md",
+  "assets": [],
+  "changed": false,
+  "content_hash": "3df6ac92b0eb1aed365304bc7042c94d58ee378def55b2f12cb5b1578025560d",
+  "content_type": "text/markdown",
+  "error": null,
+  "fetched_at": "2026-07-30T04:32:45.801095Z",
+  "final_url": null,
+  "pillar": "21-decision-guides",
+  "requested_url": null,
+  "saved_at": "2026-07-30T04:32:45.801667Z",
+  "schema_version": 1,
+  "size_bytes": 1242,
+  "source_id": "dg-agent-vs-workflow",
+  "source_path": "/Users/srishtisingh/Desktop/Cursor/production_grade_rag/data/decision_guides/agent_vs_deterministic_workflow.md",
+  "source_url": null,
+  "status": "success",
+  "status_code": null,
+  "title": "Decision Guide \u2014 Agent vs Deterministic Workflow"
+}

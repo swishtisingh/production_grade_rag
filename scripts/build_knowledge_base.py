@@ -1,13 +1,8 @@
-"""Build or incrementally update the knowledge base."""
+"""Compatibility wrapper for the ``kb-build`` project command."""
 
 from __future__ import annotations
 
-
-def main() -> None:
-    raise NotImplementedError(
-        "Wire this script to knowledge_base.pipeline.build once implemented."
-    )
-
+from knowledge_base.main import main
 
 if __name__ == "__main__":
     main()

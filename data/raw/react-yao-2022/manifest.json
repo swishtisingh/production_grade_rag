@@ -1,0 +1,22 @@
+{
+  "adapter": "pdf",
+  "artifact_path": "document.pdf",
+  "assets": [],
+  "changed": true,
+  "content_hash": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "content_type": "application/pdf",
+  "error": null,
+  "fetched_at": "2026-07-30T04:33:06.630331Z",
+  "final_url": "https://arxiv.org/pdf/2210.03629",
+  "pillar": "16-research-papers",
+  "requested_url": "https://arxiv.org/pdf/2210.03629.pdf",
+  "saved_at": "2026-07-30T04:33:06.631752Z",
+  "schema_version": 1,
+  "size_bytes": 633805,
+  "source_id": "react-yao-2022",
+  "source_path": null,
+  "source_url": "https://arxiv.org/pdf/2210.03629.pdf",
+  "status": "success",
+  "status_code": 200,
+  "title": "ReAct: Synergizing Reasoning and Acting in Language Models"
+}

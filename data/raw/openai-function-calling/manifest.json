@@ -1,0 +1,32 @@
+{
+  "adapter": "http",
+  "artifact_path": "document.html",
+  "assets": [
+    {
+      "alt_text": "OpenAI Developers",
+      "content_hash": "d5cc890ab11d5402efc37131624ae0cef1013643155c0ae9bf9aee67de21cd4f",
+      "id": "3420a01003db5bac",
+      "media_type": "image/svg+xml",
+      "path": "assets/images/3420a01003db-OpenAI_Developers.svg",
+      "size_bytes": 11728,
+      "source_url": "https://developers.openai.com/OpenAI_Developers.svg"
+    }
+  ],
+  "changed": true,
+  "content_hash": "f3adb6bdce68fc898554c603993e756cdf3678362b738493d38817c8829ffc37",
+  "content_type": "text/html",
+  "error": null,
+  "fetched_at": "2026-07-30T04:32:54.218823Z",
+  "final_url": "https://developers.openai.com/api/docs/guides/function-calling",
+  "pillar": "09-mcp-tool-calling",
+  "requested_url": "https://platform.openai.com/docs/guides/function-calling",
+  "saved_at": "2026-07-30T04:32:54.220223Z",
+  "schema_version": 1,
+  "size_bytes": 937506,
+  "source_id": "openai-function-calling",
+  "source_path": null,
+  "source_url": "https://platform.openai.com/docs/guides/function-calling",
+  "status": "success",
+  "status_code": 200,
+  "title": "OpenAI \u2014 Function Calling"
+}
